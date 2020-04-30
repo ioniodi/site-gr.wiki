@@ -32,7 +32,7 @@
 - [ ] Δημιουργία αρχείων για την [συνεισφορά](https://help.github.com/en/github/building-a-strong-community/setting-guidelines-for-repository-contributors) και τα [αιτήματα](https://help.github.com/en/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository) [παράδειγμα1](https://github.com/epidrome/cover-card/blob/master/.github/CONTRIBUTING.md)
 - [ ] Ενημέρωση αναζήτησης για όλο το περιεχόμενο (Algolia?)
 - [ ] Δυναμικό περιεχόμενο στην αρχική σελίδα
-- [ ] Κεντρικός χάρτης πλοήγησης με την οργάνωση και τις βασικές σελίδες (/sitemap.md)
+- [x] Κεντρικός χάρτης πλοήγησης με την οργάνωση και τις βασικές σελίδες (/sitemap.md)
 - [ ] κεντρικός φάκελος για όλες τις συλλογές σύμφωνα με το jekyll 3.7
 - [ ] layout+yaml ερευνητικά προγράμματα ως ανακοινώσεις (start-end date sorting)
 - [x] Προσθήκη χάρτη και σύνδεση με την εφαρμογή πλοήγησης στο κινητό του χρήστη

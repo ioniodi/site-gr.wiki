@@ -29,7 +29,7 @@
 - [ ] Ενημέρωση των κατηγοριών και των ετικετών των ανακοινώσεων σύμφωνα με την αντίστοιχη [λίστα](https://github.com/ioniodi/site-gr/wiki/%CE%91%CF%81%CF%87%CE%B9%CF%84%CE%B5%CE%BA%CF%84%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE-%CF%84%CE%B7%CF%82-%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B9%CF%82-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%8E%CF%83%CE%B5%CE%B9%CF%82-(categories,-tags)). 
 
 ## Εύκολα
-- [ ] Δημιουργία αρχείων για την [συνεισφορά](https://help.github.com/en/github/building-a-strong-community/setting-guidelines-for-repository-contributors) και τα [αιτήματα](https://help.github.com/en/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository) [παράδειγμα1](https://github.com/epidrome/cover-card/blob/master/.github/CONTRIBUTING.md)
+- [x] Δημιουργία αρχείων για την [συνεισφορά](https://help.github.com/en/github/building-a-strong-community/setting-guidelines-for-repository-contributors) και τα [αιτήματα](https://help.github.com/en/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository) [παράδειγμα1](https://github.com/epidrome/cover-card/blob/master/.github/CONTRIBUTING.md)
 - [ ] Ενημέρωση αναζήτησης για όλο το περιεχόμενο (Algolia?)
 - [ ] Δυναμικό περιεχόμενο στην αρχική σελίδα
 - [x] Συντομεύσεις πλοήγησης με την οργάνωση και τις βασικές σελίδες
@@ -45,7 +45,7 @@
 - [ ] social media integration: facebook (ad block check)
 - [ ] (on progress)πρόγραμμα μαθημάτων ως δομή δεδομένων-παρουσίαση
 - [ ] σελίδα 404 που να περιέχει αναζήτηση και σχετικά περιεχόμενα
-- [ ] Οργάνωση των μαθημάτων κορμού-επιλογής-κατεύθυνσης
+- [x] Οργάνωση των μαθημάτων κορμού-επιλογής-κατεύθυνσης
 - [ ] Wiki: Τεκμηρίωση για τους ρόλους-χρήστες του συστήματος, π.χ., πως μπορεί κάποιος να προσθέσει μια ανακοίνωση με μια απλή φόρμα
 - [ ] Wiki: Τεκμηριωμένη ροή εργασίας για την ανάπτυξη και την παραγωγή, π.χ., πως είναι οργανωμένο το σύστημα και καλές πρακτικές ανάπτυξης
 - [x] Τοπική αποθήκευση πληροφορίας για τη βιβλιογραφία μαθημάτων και δυναμική εμφάνισή τους

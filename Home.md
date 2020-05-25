@@ -10,7 +10,7 @@
 
 1. [Μαθήματα](https://github.com/ioniodi/site-gr/wiki/Courses)
 
-2. [Ανακοινώσεις](https://github.com/ioniodi/site-gr/wiki/CMS-Netlify)
+2. [Ανακοινώσεις](https://github.com/ioniodi/site-gr/wiki/CMS-Netlify) και [ετικέτες](https://github.com/ioniodi/site-gr/wiki/Taxonomy)
 
 3. [Βιβλία]()
 

@@ -4,7 +4,7 @@
 ## Περιγραφή
 Στο [documentation του minimal-mistakes](https://mmistakes.github.io/minimal-mistakes/docs/upgrading/) περιγράφονται διάφοροι τρόποι με τους οποίους μπορεί κάποιος να αναβαθμίσει την δική του έκδοση του θέματος. Στην προκειμένη περίπτωση ακολουθώντας το [guide](https://mmistakes.github.io/minimal-mistakes/docs/upgrading/#use-git) με το git του mmistakes είναι μια καλή αφετηρία.
 
-Είναι προφανές οτι θα προκύψουν merge conflicts για αυτό ένα editor σαν το [vscode](https://code.visualstudio.com/) που παρουσιάζει πολύ ωραία τέτοια θέματα θα σας φανεί πολύ χρήσιμο σε αυτήν την κατάσταση.
+Είναι προφανές οτι θα προκύψουν [merge conflicts](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line) για αυτό ένα editor σαν το [vscode](https://code.visualstudio.com/) που παρουσιάζει πολύ ωραία τέτοια θέματα θα σας φανεί πολύ χρήσιμο σε αυτήν την κατάσταση.
 
 Παρακάτω φαίνονται μερικά αρχεία που χρειάστηκε χειροκίνητη επέμβαση:
 

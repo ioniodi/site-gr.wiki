@@ -16,4 +16,4 @@
 
 Τέλος, θα ήταν δυνατό να προσαρμοστεί εύκολα η προαναφερόμενη λογική για οποιοδήποτε Πρόγραμμα Σπουδών, φτιάχνοντας αντίστοιχα `types` για κάθε κατηγορία μαθήματος.
 
-Σχετικό issue: [#71](https://github.com/ioniodi/site-gr/issues/71)
+Σχετικά issues: [#71](https://github.com/ioniodi/site-gr/issues/71), [#79](https://github.com/ioniodi/site-gr/issues/79)

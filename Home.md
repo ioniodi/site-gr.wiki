@@ -4,7 +4,7 @@
 
 2. [Workflow](https://github.com/ioniodi/site-gr/wiki/Workflow)
 
-3. Αρχιτεκτονική
+3. [Αρχιτεκτονική](https://github.com/ioniodi/site-gr/wiki/Architecture)
 
 4. [Write access levels](https://github.com/ioniodi/site-gr/wiki/Write-access-levels)
 

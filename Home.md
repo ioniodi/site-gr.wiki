@@ -8,19 +8,27 @@
 
 4. [Write access levels](https://github.com/ioniodi/site-gr/wiki/Write-access-levels)
 
-Οδηγίες για την οργάνωση και την δομή των επιμέρους αρχείων:
+Συλλογές:
 
 1. [Μαθήματα](https://github.com/ioniodi/site-gr/wiki/Courses)
 
 2. [Ανακοινώσεις](https://github.com/ioniodi/site-gr/wiki/Posting-with-CMS-Netlify) και [ετικέτες](https://github.com/ioniodi/site-gr/wiki/Taxonomy)
 
+3. Προσωπικό
+
+4. Ερευνητικά προγράμματα
+
+5. Εργαστήρια
+
+Οδηγίες για την οργάνωση και την δομή των επιμέρους αρχείων:
+
+1. Αρχική: Δυναμικό περιεχόμενο, βίντεο στο υπόβραθρο, κοινωνικά μέσα
+
+2. Επικοινωνία και χάρτες
+
 3. [Βιβλία μαθημάτων](https://github.com/ioniodi/site-gr/wiki/Course-bibliography)
 
-4. Προσωπικό
-
-5. Προγράμματα
-
-6. Εργαστήρια
+4. Ωρολόγιο
 
 Στις [οδηγίες βαθμολόγησης](https://github.com/ioniodi/site-gr/wiki/Grading) θα βρείτε ιδέες για συνεισφορά και τον τρόπο βαθμολόγησης.
 

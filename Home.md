@@ -22,9 +22,9 @@
 
 Οδηγίες για την οργάνωση και την δομή των επιμέρους αρχείων:
 
-1. Αρχική: Δυναμικό περιεχόμενο, βίντεο στο υπόβραθρο, κοινωνικά μέσα
+1. Αρχική: [Δυναμικό περιεχόμενο](https://github.com/ioniodi/site-gr/wiki/Dynamic-items-on-home-page), [βίντεο στο υπόβραθρο](https://github.com/ioniodi/site-gr/wiki/Video-background-on-home-page), κοινωνικά μέσα
 
-2. Επικοινωνία και χάρτες
+2. [Επικοινωνία και χάρτες](https://github.com/ioniodi/site-gr/wiki/Contact-and-maps)
 
 3. [Βιβλία μαθημάτων](https://github.com/ioniodi/site-gr/wiki/Course-bibliography)
 

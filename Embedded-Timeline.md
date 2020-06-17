@@ -45,6 +45,13 @@
 ```
 Σε αντίθετη περίπτωση, είναι πιθανό να προκύψουν προβλήματα κατά την εμφάνιση του περιεχομένου, κυρίως σε φορητές συσκευές.
 Λεπτομέρειες σχετικά με την _εν λόγω δομή απεικόνισης_ και τον τρόπο λειτουργίας της, αναλύονται ενδελεχώς [στα σχόλια του ζητήματος](https://github.com/ioniodi/site-gr/pull/105#issuecomment-619644062).
+#### Facebook Page Plugin Limitations:
+Η αρχική ιδέα του ζητήματος ήταν η ενσωμάτωση [του χρονολογίου του Πανεπιστημίου](https://www.facebook.com/ionio.gr) στην αρχική σελίδα. Ωστόσο λόγω αυστηρότερων περιορισμών του API αλλά και το μπλοκάρισμά του από [ορισμένα προγράμματα περιήγησης](https://github.com/ioniodi/site-gr/issues/83#issuecomment-607420148), καταλήξαμε στην αντικατάστασή του με αυτό του Twitter.
+Σύμφωνα με [αναφορές](https://qualifio.com/blog/en/facebook-page-plugin-pay-attention-new-changes/), οι περιορισμοί του Facebook διακρίνονται σε:
+* Περιορισμούς χώρας
+* Περιορισμούς ηλικίας
+
+Σε αντίθεση με το Twitter, του οποίου μοναδική απαίτηση είναι το προβαλλόμενο προφίλ να είναι δημόσιο.
 #### Related Issues/PRs:
 https://github.com/ioniodi/site-gr/issues/83,<br> https://github.com/ioniodi/minimal-ionio/pull/23,<br> https://github.com/ioniodi/site-gr/pull/105,<br> https://github.com/ioniodi/site-gr/pull/94.
 #### Known Issues:

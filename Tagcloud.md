@@ -39,6 +39,7 @@ Oρίζονται επίσης, με τρόπο δυναμικό, τα permalink
 ### Σχετικά Issues: 
 * https://github.com/ioniodi/site-gr/issues/111
 * https://github.com/ioniodi/site-gr/issues/59
+* https://github.com/ioniodi/site-gr/issues/157
 
 ### References:
 

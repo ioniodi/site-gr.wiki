@@ -28,7 +28,9 @@
 
 3. [Βιβλία μαθημάτων](https://github.com/ioniodi/site-gr/wiki/Course-bibliography)
 
-4. Ωρολόγιο
+4. Ωρολόγιο Πρόγραμμα
+
+5. Συντομεύσεις πλοήγησης
 
 Στις [οδηγίες βαθμολόγησης](https://github.com/ioniodi/site-gr/wiki/Grading) θα βρείτε ιδέες για συνεισφορά και τον τρόπο βαθμολόγησης.
 
